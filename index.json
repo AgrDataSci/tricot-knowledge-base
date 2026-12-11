@@ -1,11 +1,11 @@
 {
- "version": "acc93c50d7b7",
- "updated": "2026-11-26",
+ "version": "29648da386b3",
+ "updated": "2026-12-11",
  "cards": 72,
  "raw_base": "https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/",
  "skill": {
   "path": "SKILL.md",
-  "hash": "f45258c54149"
+  "hash": "d226e581ac77"
  },
  "people": {
   "path": "people.md",
