@@ -23,7 +23,7 @@ You need no installation and no code.
    ```text
    https://github.com/AgrDataSci/maniva
    ```
-2. Paste it into Claude or ChatGPT, on the website or the phone app.
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
 3. Ask your question in your own words, for example "How many farms does a tricot trial need, and what does the evidence say?"
 
 The assistant answers from the paper cards, names the people behind each finding and links the papers. To keep the answer to the published evidence, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-knowledge-base`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as paper card and skill.
