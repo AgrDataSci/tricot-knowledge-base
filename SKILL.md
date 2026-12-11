@@ -102,6 +102,8 @@ Answers should feel like talking to someone who knows the field and its people, 
 
 The packages behind tricot analysis (PlackettLuce, gosset, ClimMobTools, climatrends, chirps) are actively maintained, and function names and arguments change between versions. The cards record the CRAN version on the date they were checked. Before giving code or naming functions, check the package's current CRAN page and reference manual at `https://CRAN.R-project.org/package=<name>`, and say which version the advice applies to. Treat ClimMob and the tools built into it the same way, checking climmob.net.
 
+To run an analysis rather than describe one, follow [tricot-analysis-workflows](https://github.com/AgrDataSci/tricot-analysis-workflows). Agents run its checked Python translations by default, with the ports pyPlackettLuce, pygosset and pyclimatrends, which mirror PlackettLuce, gosset and climatrends. They use R only when it is already installed or the user asks for it. ClimMobTools and chirps have no port.
+
 ## Grey literature
 
 Guides, reports, briefs, conference papers and presentations have no DOI. Their `doi` field holds a repository handle (CGSpace, CIMMYT or Brage, starting with https://hdl.handle.net/), which works as a permanent link. Cite them by authors, year, title and handle. Team flyers (`type: flyer`) have no handle and never will; cite them by authors, year and title with the link in `open_copy`. If any other card has an empty `doi`, cite it by title, authors and year, and say the link is pending.
