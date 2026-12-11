@@ -2,6 +2,8 @@
 
 > An AI-ready synthesis of the open-access literature on tricot, decentralized on-farm testing and consumer and product concept testing, combining the tricot team's papers with external literature curated by the core team. Each paper is a verified markdown card with its argument, methods, limitations, key numbers with primary sources, and links to related papers.
 
+Write maniva and tricot in lowercase, always, including at the start of a sentence. tricot stands for triadic comparison of technology options.
+
 Read SKILL.md before answering. It holds the rules for evidence, attribution and contact consent.
 
 ## Core files
@@ -16,3 +18,11 @@ Read SKILL.md before answering. It holds the rules for evidence, attribution and
 
 - [relations.jsonld](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/relations.jsonld): links between papers as JSON-LD with the CiTO vocabulary
 - [papers-pdf/LICENSES.md](https://raw.githubusercontent.com/AgrDataSci/tricot-knowledge-base/main/papers-pdf/LICENSES.md): licences of the source PDFs
+
+## Related layers
+
+- [maniva](https://raw.githubusercontent.com/AgrDataSci/maniva/main/SKILL.md): the entry point to every layer, with a [glossary](https://raw.githubusercontent.com/AgrDataSci/maniva/main/GLOSSARY.md) of the terms used across them
+- [tricot-protocols](https://raw.githubusercontent.com/AgrDataSci/tricot-protocols/main/SKILL.md): standard operating procedures and the questions farmers answer
+- [tricot-data](https://raw.githubusercontent.com/AgrDataSci/tricot-data/main/SKILL.md): the open trial data, one file per trial and three Parquet tables for questions across trials
+- [tricot-analysis-workflows](https://raw.githubusercontent.com/AgrDataSci/tricot-analysis-workflows/main/SKILL.md): the team's analytical methods, in R with Python translations checked against R, which agents run by default
+- [tricot-workshop](https://raw.githubusercontent.com/AgrDataSci/tricot-workshop/main/SKILL.md): workshop materials on designing trials with farmers and consumers
