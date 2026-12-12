@@ -13,15 +13,28 @@
 
 > Kauê de Sousa, Brayden Youngberg, Rachel Chase, Marie-Angélique Laporte
 
-**AI assistants:** before answering any question from this repository, read [`SKILL.md`](SKILL.md) for the answering rules and the topic map of cards, and [`people.md`](people.md) before crediting or suggesting anyone. See also [`AGENTS.md`](AGENTS.md).
-
 An AI-ready knowledge base of the open-access literature on tricot, on-farm testing and product testing with farmers and consumers. Each paper, report or guide is distilled into a verified markdown card with the questions it answers, its main argument, methods, stated limitations, key numbers with their primary sources, and links to the underlying data and code.
+
+## Use it
+
+You need no installation and no code.
+
+1. Copy the maniva link.
+   ```text
+   https://github.com/AgrDataSci/maniva
+   ```
+2. Paste it into Claude or ChatGPT, on the website or the phone app. These are the assistants we test maniva with. Gemini and Copilot give weaker answers for now, and others such as DeepSeek are untested. If you try one, [tell us how it went](https://forms.gle/iJqjqCWhWVify6mH6).
+3. Ask your question in your own words, for example "How many farms does a tricot trial need, and what does the evidence say?"
+
+The assistant answers from the paper cards, names the people behind each finding and links the papers. To keep the answer to the published evidence, paste this repository's link instead, `https://github.com/AgrDataSci/tricot-knowledge-base`. The [glossary](https://github.com/AgrDataSci/maniva/blob/main/GLOSSARY.md) explains words such as paper card and skill.
+
+**AI assistants.** Read [`AGENTS.md`](AGENTS.md), then [`SKILL.md`](SKILL.md) for the answering rules and the topic map of cards, and [`people.md`](people.md) before crediting or suggesting anyone.
 
 Most cards cover the tricot team's own work. Others cover external literature, such as participatory plant breeding, on-farm experimentation and data principles, curated by the core team to give context and reduce team bias. Each card's `source` field says which it is (`team` or `external`). A card is `team` when at least one author is listed in [`people.md`](people.md).
 
 The repository works as a [Claude skill](SKILL.md), so an AI assistant can answer questions the way a colleague who knows this literature, and the people behind it, would. It credits the authors by name, reports numbers with their primary sources, says where the evidence is thin and, where authors agree, suggests who to talk to next. The cards are plain markdown, so people and other AI tools can read them directly.
 
-This is the literature layer of [maniva](https://github.com/AgrDataSci/maniva), the AI-ready documentation for tricot, alongside [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols) and [tricot-data](https://github.com/AgrDataSci/tricot-data).
+This is the literature layer of [maniva](https://github.com/AgrDataSci/maniva), an open commons for agricultural research, alongside [tricot-protocols](https://github.com/AgrDataSci/tricot-protocols) and [tricot-data](https://github.com/AgrDataSci/tricot-data).
 
 ## What you can ask
 
@@ -66,7 +79,11 @@ Every source document has a long-format card. `python scripts/build_index.py` re
 | Costing on-farm testing | angudubo-2026-guide (costing template), angudubo-2026-zari (maize, Zambia), angudubo-2026-naro (common bean, Uganda), desousa-2024-asd (potato, Rwanda), occelli-2024-agecon (bean, Central America) |
 | Mainstreaming in breeding | 1000farms-2025-report, howland-2025-report |
 
-## Use it
+---
+
+*The rest of this page is for people who work with the files and code directly.*
+
+## Install as a skill
 
 **In Claude.** Download the [latest skill package](https://github.com/AgrDataSci/tricot-knowledge-base/releases/latest/download/tricot-knowledge-base.zip) and upload it under Customize > Skills. Code execution must be on, and on Team or Enterprise plans an owner may need to allow skills. Claude loads `SKILL.md`, with its rules and topic map, whenever a question touches tricot or on-farm testing, and opens only the cards it needs.
 
