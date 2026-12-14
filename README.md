@@ -1,4 +1,5 @@
 <!-- badges: start -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25207171.svg)](https://doi.org/10.5281/zenodo.25207171)
 [![Build index](https://github.com/AgrDataSci/tricot-knowledge-base/actions/workflows/build-index.yml/badge.svg)](https://github.com/AgrDataSci/tricot-knowledge-base/actions/workflows/build-index.yml)
 [![ProjStatus](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![Lifecycle](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
