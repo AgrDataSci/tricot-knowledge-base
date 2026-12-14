@@ -31,7 +31,7 @@ highlights: []
 
 colophon:
   title: "Published evidence for product advancement decisions. An AI-ready knowledge base with rules for responsible use"
-  citation: "de Sousa K, Youngberg B, Chase R, Laporte M-A. 2026. Published evidence for product advancement decisions. An AI-ready knowledge base with rules for responsible use. Working Paper. CGIAR Accelerator for Digital Transformation. https://github.com/AgrDataSci/tricot-knowledge-base"   # replace the link with the concept DOI of the repository once Zenodo issues it, as the analysis-workflows paper cites its layer
+  citation: "de Sousa K, Youngberg B, Chase R, Laporte M-A. 2026. Published evidence for product advancement decisions. An AI-ready knowledge base with rules for responsible use. Working Paper. CGIAR Accelerator for Digital Transformation. https://doi.org/10.5281/zenodo.25207171"   # the concept DOI of the repository, as the analysis-workflows paper cites its layer
   handle: ""                # CGSpace handle, empty until issued
   licence: "CC BY 4.0"
   acknowledgements: "This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 5, by the Gates Foundation through 1000FARMS (INV-031561), and by CGIAR Breeding for Tomorrow through the project Enabling Breakthrough Product Delivery through Regional Breeding Networks, funded by the Gates Foundation through CIMMYT (subgrant BRS_2026_499). We thank the authors of the papers in the knowledge base, and the colleagues who agreed to be suggested as contacts."

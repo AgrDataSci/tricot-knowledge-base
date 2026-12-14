@@ -6,7 +6,7 @@ Changes made before this file existed are recorded in the [commit history](https
 
 ## 1.0.0 (14 December 2026)
 
-First release, archived on Zenodo.
+First release, archived on Zenodo (concept DOI [10.5281/zenodo.25207171](https://doi.org/10.5281/zenodo.25207171)).
 
 ### Added
 
