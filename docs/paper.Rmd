@@ -1,34 +1,35 @@
 ---
 title: An AI-ready evidence base on product testing with users in agriculture
 author:
-  - name: Rachel Chase
-    affiliation: a
-  - name: Brayden Youngberg
-    affiliation: a
-  - name: Marie-Angélique Laporte
-    affiliation: c
   - name: Kauê de Sousa
     email: k.desousa@cgiar.org
-    affiliation: b,d
+    affiliation: a,b
     correspondingauthor: true
+  - name: Brayden Youngberg
+    affiliation: c
+  - name: Rachel Chase
+    affiliation: c
+  - name: Marie-Angélique Laporte
+    affiliation: d
 address:
   - code: a
-    organization: Bioversity International
-    country: France
-  - code: b
     organization: Digital Inclusion, Bioversity International
     city: Montpellier
     country: France
-  - code: c
-    organization: Performance Innovation and Strategic Analysis for Impact (PISA4), Bioversity International
-    city: Montpellier
-    country: France
-  - code: d
+  - code: b
     organization: Department of Agricultural Sciences, University of Inland Norway
     city: Hamar
     country: Norway
+  - code: c
+    organization: Bioversity International
+    city: Montpellier
+    country: France
+  - code: d
+    organization: Performance Innovation and Strategic Analysis for Impact (PISA4), Bioversity International
+    city: Montpellier
+    country: France
 abstract: |
-  Agricultural products succeed when they meet the needs of the people who use them. Whether a new variety, seed product or food reaches farmers and consumers depends on how it performs in their fields and kitchens, what they value, and how well it copes with climate risk. Since it was first proposed in 2011, the tricot approach to testing products with farmers and consumers has produced a large body of evidence on exactly these questions [@vanEtten2011; @deSousa2024], but it is spread across journal articles, guides, reports, briefs and presentations that few people have time to search. AI assistants could close this gap, yet an assistant without curated sources may invent results, misreport numbers or stretch a finding from one crop and country into a general rule. We present an AI-ready evidence base that distils fifteen years of openly available publications on tricot and related approaches to product testing with farmers and consumers into verified markdown cards, each recording the questions a source answers, its methods and stated limitations, key numbers with their primary sources, and links to the related data and code. The repository works as a skill for any AI assistant, with explicit rules for evidence boundaries, attribution and contact consent. It is the evidence layer of a set of linked AI-ready resources, developed within the CGIAR Digital Transformation Accelerator, on published evidence, field protocols, on-farm trial data and analytical approaches for the demand-led development of agricultural products.
+  Agricultural products succeed when they meet the needs of the people who use them. Whether a new variety, seed product or food reaches farmers and consumers depends on how it performs in their fields and kitchens, what they value, and how well it copes with climate risk. Since it was first proposed in 2011, the tricot approach to testing products with farmers and consumers has produced a large body of evidence on exactly these questions [@vanEtten2011; @deSousa2024], but it is spread across journal articles, guides, reports, briefs and presentations that few people have time to search. AI assistants could close this gap, yet an assistant without curated sources may invent results, misreport numbers or stretch a finding from one crop and country into a general rule. We present an AI-ready evidence base that distils the openly available publications on tricot and related approaches to product testing with users into 72 verified markdown cards. Each card records the questions a source answers, its methods and stated limitations, key numbers with their primary sources, and links to related papers, data and code. The repository works as a skill for any AI assistant, with explicit rules for evidence boundaries, attribution and contact consent. It is the evidence layer of maniva, an open commons for agricultural research developed within the CGIAR Digital Transformation Accelerator, and contributes to the Enable Area of Work of CGIAR Breeding for Tomorrow. This working paper reports version 1.0.0.
 keywords:
  - demand-led product development
  - product testing with users
@@ -38,7 +39,7 @@ keywords:
  - knowledge base
  - AI-ready documentation
  - FAIR principles
-journal: "Zenodo"
+journal: "CGSpace"
 date: "`r Sys.Date()`"
 linenumbers: false
 numbersections: false
@@ -51,15 +52,15 @@ output:
 
 # Suggested citation
 
-> Chase, R.; Youngberg, B.; Laporte, M.-A.; de Sousa, K. (2026) An AI-ready evidence base on product testing with users in agriculture. Version 0.1.0. <https://github.com/AgrDataSci/tricot-knowledge-base>.
+> de Sousa, K.; Youngberg, B.; Chase, R.; Laporte, M.-A. (2026) An AI-ready evidence base on product testing with users in agriculture. Working paper. Bioversity International, Montpellier, France.
 
-The most recent version of the knowledge base and this paper is always available at the repository link above.
+This working paper describes version 1.0.0 of the knowledge base, archived on Zenodo, and reports it as a product of the CGIAR Digital Transformation Accelerator and a contribution to the Enable Area of Work of CGIAR Breeding for Tomorrow. The most recent version of the knowledge base and this paper is always available at <https://github.com/AgrDataSci/tricot-knowledge-base>.
 
 \pagebreak
 
 # Statement of need
 
-Agricultural research and development is shifting from supply to demand. A new variety, seed product or food succeeds only if farmers, processors and consumers want it, and the way to know that is to test products with the people who will use them, in the conditions where they will use them. The tricot approach was designed for this purpose. First proposed as a way to crowdsource crop improvement with farmers [@vanEtten2011], it asks participants to test three products out of a larger set, assigned at random, and to rank them in their own fields or homes [@vanEtten2019]. Over fifteen years, the approach has been applied to more than 30 crops in more than 25 countries, and extended to consumer testing and to product concepts that do not yet exist [@deSousa2024]. Combined with genomic, socio-economic and climate data, tricot rankings have improved the prediction of on-farm performance [@deSousa2021] and revealed user segments with distinct preferences [@Voss2025].
+Agricultural research and development is shifting from supply to demand. A new variety, seed product or food succeeds only if farmers, processors and consumers want it, and the way to know that is to test products with the people who will use them, in the conditions where they will use them. The tricot approach was designed for this purpose. First proposed as a way to crowdsource crop improvement with farmers [@vanEtten2011], it asks participants to test three products out of a larger set, assigned at random, and to rank them in their own fields or homes [@vanEtten2019]. Twelve years after its first trials, tricot had reached about 150,000 farmer-managed plots across the Global South, testing cereals, legumes, vegetables, roots and tubers, and it now extends to consumer testing and to product concepts that do not yet exist [@deSousa2024]. Combined with genomic, socio-economic and climate data, tricot rankings have improved the prediction of on-farm performance [@deSousa2021] and revealed user segments with distinct preferences [@Voss2025].
 
 This evidence informs every stage of a product's development. It helps to define what a product should be, to choose among candidates, to decide which ones to advance and release, and to understand who will adopt them. It answers practical questions. How many participants does a trial need? Do farmer rankings agree with measured yield? Which traits drive preference, and do women and men, or different market segments, value different products? Yet the answers sit in dozens of documents of different types, written for readers who already know where to look.
 
@@ -67,23 +68,27 @@ The people who need these answers are many. They include breeders and product ma
 
 We built the knowledge base so that anyone working on demand-led products, and the AI assistants they work with, can consult this evidence the way they would consult a colleague who knows the work and the people behind it.
 
-# Place in the AI-ready suite
+# Place in maniva
 
-The knowledge base is the evidence layer of maniva (<https://github.com/AgrDataSci/maniva>), an open commons of evidence, protocols, data and analysis for agricultural research, made of linked repositories in which each layer carries its own skill. The other layers hold the field protocols, the harmonized on-farm trial data and the team's analytical approaches, including how trial data link with climate, soil and other environmental data. A shared template supports reproducible analyses across them [@deSousaLaporte2026]. The suite and its design are described in the maniva repository.
+The knowledge base is the evidence layer of maniva (<https://github.com/AgrDataSci/maniva>), an open commons for agricultural research, made of linked repositories in which each layer carries its own skill and citation. The other layers hold the field protocols, the harmonized on-farm trial data and the team's analytical approaches, including how trial data link with climate, soil and other environmental data. A shared template supports reproducible analyses across them [@deSousaLaporte2026]. The suite and its design are described in the maniva repository.
 
 The layers connect through shared identifiers. A card names the dataset its findings rest on, a dataset names the protocol that produced it, and protocols and data share trait definitions from the Crop Ontology. An assistant can follow these links from a published finding to the trials behind it, and to the analytical approaches that relate trial results to climate.
 
 # Content
 
-The knowledge base holds one card for each source document, covering fifteen years of published evidence, from the first proposal of the approach [@vanEtten2011] to the current tricot handbook [@Chase2026]. Most sources concern tricot, but the knowledge base also covers related work on product testing with users, such as consumer testing of processed foods, product concept testing with videos, and data standards for breeding. By type, the majority are peer-reviewed research articles, and the others include software papers, reviews, guides, reports, policy briefs, working papers, preprints and presentations, each labelled by type so that an assistant can weigh it accordingly. The repository grows as new work is published, and each change updates the version of the skill. The cards cover pre-breeding with genebanks, the origins and guides of the approach, data quality and impact, climate and genomic analysis, software and data standards, applications to specific crops, consumer and product concept testing, gender and inclusion, and the mainstreaming of tricot in breeding programs.
+Version 1.0.0 holds 72 cards, one for each source document. Sixty-one cover the tricot team's own work, from the first proposal of the approach [@vanEtten2011] to the current tricot handbook [@Chase2026]. Eleven cover external literature that the core team curated to give context and reduce team bias, such as participatory breeding programs, the reporting and bias of on-farm experiments, the reliability of cultivars against a check, trait prioritization, the CARE principles for Indigenous data governance, and an independent evaluation of tricot. By type, 34 are research articles and the others are reviews, software papers, reports, guides, perspectives, policy briefs, a book, a working paper, a preprint, a conference paper, a flyer and presentations. Fifty-three cards cover peer-reviewed sources, and each card is labelled by type so that an assistant can weigh it accordingly.
 
-Each card follows one template. Its metadata give the DOI or repository handle, a stable open copy, the license, the dataset and code behind the paper, the crops and regions covered, search keywords and a one-sentence gist. Its body lists the questions the source answers, a summary of 400 to 500 words written in our own words, the methods in brief, the limitations stated by the authors, a table of key numbers with their primary sources, and notes on discrepancies with other cards. An optional field records claims the source is likely to be stretched to but does not support.
+The cards cover pre-breeding with genebanks, the origins and guides of the approach, data quality and impact, participatory research and on-farm experimentation, climate and genomic analysis, software and data standards, applications to specific crops, consumer and product concept testing, gender and inclusion, the cost of on-farm testing, and the mainstreaming of tricot in breeding programs. The repository grows as new work is published, and each change updates the version of the skill.
+
+Each card follows one template. Its metadata give the DOI or repository handle, a stable open copy, the license, the dataset and code behind the paper, the crops and regions covered, whether the source is peer-reviewed, search keywords and a one-sentence gist. Its body lists the questions the source answers, a summary of 400 to 500 words written in our own words, the methods in brief, the limitations stated by the authors, a table of key numbers with their primary sources, and notes on discrepancies with other cards. A field named `not_established` records claims the source is likely to be stretched to but does not support.
 
 # Repository structure
 
 ```text
 tricot-knowledge-base/
-|-- SKILL.md            # Skill instructions, version and paper index
+|-- SKILL.md            # Skill instructions, version and topic map of the cards
+|-- index.md            # Gist of every card (generated)
+|-- INSTALL.md          # How an assistant helps a user install the skill
 |-- people.md           # People behind the papers, naming and consent
 |-- AGENTS.md           # Entry point for AI agents
 |-- llms.txt            # Short map of the repository for AI tools
@@ -92,7 +97,8 @@ tricot-knowledge-base/
 |-- papers/             # One card per source
 |-- papers-pdf/         # Source documents and their licenses
 |-- TEMPLATE.md         # Template for new cards
-|-- scripts/            # Rebuilds the index and version
+|-- scripts/            # Rebuilds the index and checks cards against PDFs
+|-- reviews/            # Review records and changes to each card
 |-- tests/              # Evaluations of card format and answers
 |-- docs/               # This paper
 |-- CITATION.cff
@@ -112,6 +118,8 @@ tricot-knowledge-base/
 
 # Verification and evaluation
 
+Every card went through two checks before release. A script extracts the text of each source and confirms that the card's DOI, title, author surnames and every number in its body appear in the source. A flag marks a place to look rather than an error, since a number can be rounded, derived or read from a figure. A person then checked each card against its source, resolved the flags, and recorded every change in the review files. All 72 cards in version 1.0.0 are marked as checked by a person.
+
 We tested two card formats on the same source. A short card held a summary and key numbers. A long card added the questions the paper answers, the methods and the stated limitations. Answering expert questions from one card at a time, the long format gave more complete and better-grounded answers, for example the reasoning behind a recommended trial size rather than the number alone. All cards now use the long format.
 
 A second evaluation probes whether an assistant keeps evidence boundaries, regulatory distinctions, primary-source provenance and contact consent. It poses adversarial questions, such as whether tricot is approved for releasing a crop in a country without a primary record, or whether a researcher's email can be found online when consent is pending. Answers are scored on factual accuracy, provenance, scope, uncertainty and consent. Any fabricated source, unsupported claim of regulatory approval or breach of consent counts as an automatic failure. The evaluation is meant to be rerun after every change to the skill.
@@ -126,18 +134,23 @@ The rules in the skill also serve as practical guidance for responsible use. The
 
 # Implementation and usage
 
-Users reach the knowledge base in four ways. The simplest is to share one link.
+Users need no installation and no code. The simplest route is to paste the maniva link (<https://github.com/AgrDataSci/maniva>) into an AI assistant with web access and ask a question in their own words. The maniva routing skill sends each question to the right layer, here the knowledge base, and the assistant answers from the live files. Pasting the link of the knowledge base itself keeps the answer to the published evidence. We test this route with Claude and ChatGPT. Gemini and Copilot give weaker answers for now, and other assistants are untested.
 
-1.  **In Claude.** Download the latest skill package from the repository releases and upload it as a skill. The assistant then consults the index whenever a question touches tricot or on-farm testing.
-2.  **In Claude Code.** Clone the repository into the skills directory.
-3.  **By sharing a link.** Paste the link of maniva (<https://github.com/AgrDataSci/maniva>) into an AI assistant with web access. Its routing skill sends each question to the right layer, here the knowledge base, and the assistant answers from the live files. The link of the knowledge base itself works the same way for evidence questions.
-4.  **By hand or with other tools.** Start from the index table in `SKILL.md` and open the relevant cards in `papers/`.
+Users who consult the evidence often can install it. In Claude, the latest skill package is uploaded as a skill from the repository releases, and in Claude Code the repository is cloned into the skills directory. After answering from the live files, the assistant offers once to guide the user through installation, and installs nothing without their agreement. People and other tools can also start from the topic map in `SKILL.md` and open the relevant cards in `papers/`.
 
 Contributors add a source by extracting its text, drafting a card from the template, checking every number against the source, adding links to related cards and authors, and opening a pull request. The index and version update automatically when the change is merged.
 
 # Limitations
 
-The knowledge base covers openly available sources produced by or with the tricot team, so it reflects the perspective of the people who developed the approach. It is a curated synthesis, not a systematic review, and the absence of a topic means it is absent from these sources, not from the literature. Summaries are written by the team and checked against the sources, but they remain interpretations, and users should cite and consult the original papers. The knowledge base informs decisions about products but does not make them. Recommendations for specific candidates require the trial data, environmental data and analyses of the other layers, several of which are still under development. Answers depend on the assistant following the rules in the skill, which the evaluations test but cannot guarantee. Consent to be suggested as a contact is collected person by person, so the assistant suggests contacts only for those who have agreed.
+The knowledge base is a curated synthesis, not a systematic review. Most cards cover openly available work produced by or with the tricot team, so the knowledge base leans towards the perspective of the people who developed the approach. External cards add context but do not cover the wider literature, and the absence of a topic means it is absent from these sources, not from the literature. Summaries are written by the team and checked against the sources, but they remain interpretations, and users should cite and consult the original papers. The knowledge base informs decisions about products but does not make them. Recommendations for specific candidates require the trial data, environmental data and analyses of the other maniva layers. Answers depend on the assistant following the rules in the skill, which the evaluations test but cannot guarantee. Consent to be suggested as a contact is collected person by person, so the assistant suggests contacts only for those who have agreed.
+
+These limits set the next steps. They include linking card keywords to AGROVOC and traits to the Crop Ontology, extending the external literature, measuring the cost of each query in tokens, and benchmarking answers given with and without the knowledge base across assistants and models.
+
+# Contribution to CGIAR programs
+
+The knowledge base is a product of the CGIAR Digital Transformation Accelerator, delivered within the 2026 package of deliverables "AI Phenotyping Recommender for Late-Stage Breeding". In this package, maniva took the place of the bespoke chatbot first proposed. It is a set of open layers that any AI assistant can use, and the knowledge base is its evidence layer. It gives the assistant the published evidence a breeder needs before turning to trial data and environmental data, so that recommendations rest on verified findings with named sources.
+
+The knowledge base also contributes to the Enable Area of Work of CGIAR Breeding for Tomorrow, which coordinates CGIAR and national breeding networks. Mainstreaming on-farm testing across these networks needs shared evidence on how to sample farms, design and cost trials, involve women and different user segments, and use farmer rankings in advancement decisions. The cards bring that evidence, including the case studies on costing on-farm trials and the report on mainstreaming tricot in the CGIAR-NARES breeding initiative, to breeding teams and national partners in the assistant they already use, and credit the people behind each finding.
 
 # Conclusion
 
@@ -145,10 +158,10 @@ Demand-led products need evidence on what users value, how products perform in t
 
 # Code and data availability
 
-The knowledge base, its source documents and this paper are openly available on GitHub at <https://github.com/AgrDataSci/tricot-knowledge-base>. The cards and documentation are released under a CC BY 4.0 license. Source documents keep their original licenses, listed in `papers-pdf/LICENSES.md`.
+The knowledge base and this paper are openly available on GitHub at <https://github.com/AgrDataSci/tricot-knowledge-base>, and each release is archived on Zenodo with its own DOI. The cards and documentation are released under a CC BY 4.0 license, with rights held by the International Plant Genetic Resources Institute (Bioversity International). The source documents stay in the GitHub repository under their original licenses, listed in `papers-pdf/LICENSES.md`, and are left out of the Zenodo archive.
 
 # Acknowledgments
 
-This work is part of the CGIAR Digital Transformation Accelerator. We thank all funders who supported this research through their contributions to the CGIAR Trust Fund (<https://www.cgiar.org/funders/>). [Additional grants to be confirmed.] We thank the authors of the papers in the knowledge base.
+This work is part of the CGIAR Digital Transformation Accelerator (2026 Package of Deliverables) and contributes to the CGIAR Breeding for Tomorrow Science Program through its Enable Area of Work. We thank all funders who supported this research through their contributions to the CGIAR Trust Fund (<https://www.cgiar.org/funders/>). We thank the authors of the papers in the knowledge base, and the colleagues who agreed to be suggested as contacts.
 
 # References
