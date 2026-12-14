@@ -31,3 +31,4 @@ build/
 docs/report.html
 docs/report-docx.md
 docs/output/*.zip
+__pycache__/
