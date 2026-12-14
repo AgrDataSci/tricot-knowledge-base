@@ -29,7 +29,7 @@ address:
     city: Montpellier
     country: France
 abstract: |
-  Agricultural products succeed when they meet the needs of the people who use them. Whether a new variety, seed product or food reaches farmers and consumers depends on how it performs in their fields and kitchens, what they value, and how well it copes with climate risk. Since it was first proposed in 2011, the tricot approach to testing products with farmers and consumers has produced a large body of evidence on exactly these questions [@vanEtten2011; @deSousa2024], but it is spread across journal articles, guides, reports, briefs and presentations that few people have time to search. AI assistants could close this gap, yet an assistant without curated sources may invent results, misreport numbers or stretch a finding from one crop and country into a general rule. We present an AI-ready evidence base that distils the openly available publications on tricot and related approaches to product testing with users into 72 verified markdown cards. Each card records the questions a source answers, its methods and stated limitations, key numbers with their primary sources, and links to related papers, data and code. The repository works as a skill for any AI assistant, with explicit rules for evidence boundaries, attribution and contact consent. It is the evidence layer of maniva, an open commons for agricultural research developed within the CGIAR Digital Transformation Accelerator, and contributes to the Enable Area of Work of CGIAR Breeding for Tomorrow. This working paper reports version 1.0.0.
+  Agricultural products succeed when they meet the needs of the people who use them. Whether a new variety, seed product or food reaches farmers and consumers depends on how it performs in their fields and kitchens, what they value, and how well it copes with climate risk. Since it was first proposed in 2011, the tricot approach to testing products with farmers and consumers has produced a large body of evidence on exactly these questions [@vanEtten2011; @deSousa2024], but it is spread across journal articles, guides, reports, briefs and presentations that few people have time to search. AI assistants could close this gap, yet an assistant without curated sources may invent results, misreport numbers or stretch a finding from one crop and country into a general rule. We present an AI-ready evidence base that distils the openly available publications on tricot and related approaches to product testing with users into 72 verified markdown cards. Each card records the questions a source answers, its methods and stated limitations, key numbers with their primary sources, and links to related papers, data and code. The repository works as a skill for any AI assistant, with explicit rules for evidence boundaries, attribution and contact consent. It is the evidence layer of maniva, an open commons for agricultural research developed within the CGIAR Digital Transformation Accelerator.
 keywords:
  - demand-led product development
  - product testing with users
@@ -39,7 +39,7 @@ keywords:
  - knowledge base
  - AI-ready documentation
  - FAIR principles
-journal: "CGSpace"
+journal: "Zenodo"
 date: "`r Sys.Date()`"
 linenumbers: false
 numbersections: false
@@ -52,9 +52,9 @@ output:
 
 # Suggested citation
 
-> de Sousa, K.; Youngberg, B.; Chase, R.; Laporte, M.-A. (2026) An AI-ready evidence base on product testing with users in agriculture. Working paper. Bioversity International, Montpellier, France.
+> de Sousa, K.; Youngberg, B.; Chase, R.; Laporte, M.-A. (2026) Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. Zenodo. <https://github.com/AgrDataSci/tricot-knowledge-base>.
 
-This working paper describes version 1.0.0 of the knowledge base, archived on Zenodo, and reports it as a product of the CGIAR Digital Transformation Accelerator and a contribution to the Enable Area of Work of CGIAR Breeding for Tomorrow. The most recent version of the knowledge base and this paper is always available at <https://github.com/AgrDataSci/tricot-knowledge-base>.
+The most recent version of the knowledge base and this paper is always available at the repository link above.
 
 \pagebreak
 
@@ -146,12 +146,6 @@ The knowledge base is a curated synthesis, not a systematic review. Most cards c
 
 These limits set the next steps. They include linking card keywords to AGROVOC and traits to the Crop Ontology, extending the external literature, measuring the cost of each query in tokens, and benchmarking answers given with and without the knowledge base across assistants and models.
 
-# Contribution to CGIAR programs
-
-The knowledge base is a product of the CGIAR Digital Transformation Accelerator, delivered within the 2026 package of deliverables "AI Phenotyping Recommender for Late-Stage Breeding". In this package, maniva took the place of the bespoke chatbot first proposed. It is a set of open layers that any AI assistant can use, and the knowledge base is its evidence layer. It gives the assistant the published evidence a breeder needs before turning to trial data and environmental data, so that recommendations rest on verified findings with named sources.
-
-The knowledge base also contributes to the Enable Area of Work of CGIAR Breeding for Tomorrow, which coordinates CGIAR and national breeding networks. Mainstreaming on-farm testing across these networks needs shared evidence on how to sample farms, design and cost trials, involve women and different user segments, and use farmer rankings in advancement decisions. The cards bring that evidence, including the case studies on costing on-farm trials and the report on mainstreaming tricot in the CGIAR-NARES breeding initiative, to breeding teams and national partners in the assistant they already use, and credit the people behind each finding.
-
 # Conclusion
 
 Demand-led products need evidence on what users value, how products perform in their hands, and how climate shapes that performance, at every stage from concept to release. Curated, verified and openly licensed evidence lets AI assistants deliver it accurately, credit the people behind the work and say where the evidence stops. The knowledge base grows with the literature, stays current in every installed copy, and connects published findings to the data and analyses that support the development of products people want.
@@ -162,6 +156,6 @@ The knowledge base and this paper are openly available on GitHub at <https://git
 
 # Acknowledgments
 
-This work is part of the CGIAR Digital Transformation Accelerator (2026 Package of Deliverables) and contributes to the CGIAR Breeding for Tomorrow Science Program through its Enable Area of Work. We thank all funders who supported this research through their contributions to the CGIAR Trust Fund (<https://www.cgiar.org/funders/>). We thank the authors of the papers in the knowledge base, and the colleagues who agreed to be suggested as contacts.
+This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 5, and by CGIAR Breeding for Tomorrow through the project Enabling Breakthrough Product Delivery through Regional Breeding Networks, funded by the Gates Foundation through CIMMYT (subgrant BRS_2026_499). We thank all funders who supported this research through their contributions to the CGIAR Trust Fund (<https://www.cgiar.org/funders/>). We thank the authors of the papers in the knowledge base, and the colleagues who agreed to be suggested as contacts.
 
 # References

@@ -114,7 +114,8 @@ tricot-knowledge-base/
 │   └── check_cards.py     # checks every card against the text of its PDF
 ├── reviews/               # review records and the changes made to each card
 ├── tests/                 # evaluation of card formats and evidence boundaries
-├── docs/                  # the working paper (paper.Rmd and paper.pdf)
+├── docs/                  # a short software paper and a working paper for CGSpace
+├── CHANGELOG.md           # every release and correction
 ├── .github/workflows/     # rebuilds the index on every push to main and renders the paper
 ├── CITATION.cff
 ├── .zenodo.json           # metadata for the Zenodo archive of each release
@@ -200,7 +201,7 @@ To cite the knowledge base, use [`CITATION.cff`](CITATION.cff).
 
 Cite the original papers for any finding you use.
 
-A working paper describing the knowledge base, its verification and its use with AI assistants is in [`docs/paper.pdf`](docs/paper.pdf).
+A short software paper describing the knowledge base, its verification and its use with AI assistants is in [`docs/paper.pdf`](docs/paper.pdf). [`docs/`](docs/) also holds a working paper for CGSpace on the CGIAR Digital Transformation Accelerator, and [`CHANGELOG.md`](CHANGELOG.md) records each release.
 
 Each release is archived on Zenodo with its own DOI. The archive holds everything except the source PDFs, which stay in this repository under their original licences.
 

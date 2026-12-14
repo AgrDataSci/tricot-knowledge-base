@@ -1,0 +1,54 @@
+# Working paper for CGSpace on Deliverable 5 of the CGIAR Digital Transformation Accelerator package
+# AI Phenotyping Recommender for Late-Stage Breeding (ABC 15, standardised operational guidelines for
+# responsible AI breeding tool use and product advancement). It describes this repository and points to it.
+# Built with the maniva-reports standard and renderer (https://github.com/AgrDataSci/maniva-reports),
+# working paper type and cgiar-dta theme, as the tricot-analysis-workflows paper. See README.md in this folder.
+type: working_paper
+cover_style: working_paper
+theme: cgiar-dta
+title: "Published evidence for product advancement decisions"
+subtitle: "An AI-ready knowledge base with rules for responsible use"
+kicker: "Working Paper"
+date: "December 2026"
+language: en
+content: content/report.md
+
+authors:          # the order of CITATION.cff, as Kauê asked (14 December 2026)
+  - {name: "Kauê de Sousa", institution: "Bioversity International"}
+  - {name: "Brayden Youngberg", institution: "Bioversity International"}
+  - {name: "Rachel Chase", institution: "Bioversity International"}
+  - {name: "Marie-Angélique Laporte", institution: "Bioversity International"}
+institutions:
+  - Bioversity International
+contacts:         # the back cover. The address maniva already publishes
+  - {name: "Kauê de Sousa", institution: "Bioversity International", email: "k.desousa@cgiar.org"}
+
+logos:            # ids of logos/registry.json in maniva-reports
+  - cgiar
+  - alliance-bioversity-ciat
+
+highlights: []
+
+colophon:
+  title: "Published evidence for product advancement decisions. An AI-ready knowledge base with rules for responsible use"
+  citation: "de Sousa K, Youngberg B, Chase R, Laporte M-A. 2026. Published evidence for product advancement decisions. An AI-ready knowledge base with rules for responsible use. Working Paper. CGIAR Accelerator for Digital Transformation. https://github.com/AgrDataSci/tricot-knowledge-base"   # replace the link with the concept DOI of the repository once Zenodo issues it, as the analysis-workflows paper cites its layer
+  handle: ""                # CGSpace handle, empty until issued
+  licence: "CC BY 4.0"
+  acknowledgements: "This work was funded by the CGIAR Digital Transformation Accelerator through the package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 5, and by CGIAR Breeding for Tomorrow through the project Enabling Breakthrough Product Delivery through Regional Breeding Networks, funded by the Gates Foundation through CIMMYT (subgrant BRS_2026_499). We thank the authors of the papers in the knowledge base, and the colleagues who agreed to be suggested as contacts."
+  ai_statement: ""
+  generated_by: "This paper was generated with artificial intelligence through maniva (de Sousa et al. 2026), an open commons for agricultural research, following the maniva-reports standard. maniva is developed under the CGIAR Digital Transformation Accelerator. An AI assistant read the files of the repository and drafted the text from them. Every count in the text comes from the files of the repository at the date of the paper. The pilot answer was given by an AI assistant from the cards it names, following the rules in SKILL.md."
+
+approved: false   # set to true once the authors approve the text
+
+cover_photo: null
+figure_widths:     # per cent of the text width, close to the saved width of each figure, so its text prints at 7 to 8 pt
+  fig-cards-by-year.png: 62
+  fig-cards-by-topic.png: 94
+page_break_before: []
+exclude_sections: []
+output_name: tricot-knowledge-base-working-paper-2026
+analysis_level: none   # counts of the repository's own files, no data analysis
+
+data:
+  source: "https://github.com/AgrDataSci/tricot-knowledge-base"
+  trial_ids: []
