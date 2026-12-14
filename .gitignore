@@ -26,3 +26,9 @@
 # Skill packaging
 build/
 *.zip
+
+# Working paper, render files of maniva-reports
+docs/report.html
+docs/report-docx.md
+docs/output/*.zip
+__pycache__/

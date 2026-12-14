@@ -1,7 +1,7 @@
 <!-- badges: start -->
 [![Build index](https://github.com/AgrDataSci/tricot-knowledge-base/actions/workflows/build-index.yml/badge.svg)](https://github.com/AgrDataSci/tricot-knowledge-base/actions/workflows/build-index.yml)
-[![ProjStatus](https://www.repostatus.org/badges/latest/wip.svg)](https://www.repostatus.org/#wip)
-[![Lifecycle](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+[![ProjStatus](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
+[![Lifecycle](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 <!-- badges: end -->
 
@@ -106,13 +106,19 @@ tricot-knowledge-base/
 ├── index.json             # machine-readable index with version, card hashes and links (generated)
 ├── relations.jsonld       # links between cards as JSON-LD with the CiTO vocabulary (generated)
 ├── papers/                # one card per paper, named <id>.md
-├── papers-pdf/            # source PDFs used to build the cards (not part of the skill)
+├── papers-pdf/            # source PDFs used to build the cards (not part of the skill or the Zenodo archive)
 │   └── LICENSES.md        # licence and source of every PDF
 ├── TEMPLATE.md            # template for new cards
-├── scripts/build_index.py # rebuilds the index, version and index.json from the cards
-├── .github/workflows/     # rebuilds the index automatically on every push to main
-├── tests/                 # evaluation of card formats
+├── scripts/
+│   ├── build_index.py     # rebuilds the index, version and index.json from the cards
+│   └── check_cards.py     # checks every card against the text of its PDF
+├── reviews/               # review records and the changes made to each card
+├── tests/                 # evaluation of card formats and evidence boundaries
+├── docs/                  # a short software paper and a working paper for CGSpace
+├── CHANGELOG.md           # every release and correction
+├── .github/workflows/     # rebuilds the index on every push to main and renders the paper
 ├── CITATION.cff
+├── .zenodo.json           # metadata for the Zenodo archive of each release
 └── LICENSE
 ```
 
@@ -152,7 +158,7 @@ Every card follows the long format in [`TEMPLATE.md`](TEMPLATE.md). It has YAML 
 
 Five rules make the cards trustworthy.
 
-- **Every number is checked against the PDF.** All numbers in all 42 cards were matched against the full text of their source by script. Mismatches between text and tables, or between papers, are recorded in the notes.
+- **Every number is checked against the PDF.** `scripts/check_cards.py` matches every number in every card against the full text of its source, and a person then checks each flag (see [`reviews/`](reviews/)). Mismatches between text and tables, or between papers, are recorded in the notes.
 - **Numbers carry their primary source.** When a paper reports a figure from another study, the card names that study, so users cite the original.
 - **R packages point to CRAN.** PlackettLuce, gosset, ClimMobTools, climatrends and chirps change over time, so cards record the CRAN version and date checked, and the skill tells the assistant to check the current version before giving code.
 - **Peer review is recorded.** Every card has `peer_reviewed: yes` or `no`. Papers in scientific journals are `yes`, because the core team screens every paper before it enters the repository (no predatory journals, trustworthy authors). Preprints, books, reports, guides, briefs, working papers, conference papers and presentations are `no`, and the skill gives them lower weight. A second field, `curated_card`, starts as `no` and turns `yes` once a person has checked the card against its source.
@@ -185,17 +191,19 @@ cp -r SKILL.md index.md INSTALL.md people.md index.json AGENTS.md papers build/t
 cd build && zip -r ../tricot-knowledge-base.zip tricot-knowledge-base
 ```
 
-`papers-pdf/`, `tests/` and `scripts/` stay in the repository and out of the skill. The packaged skill is about 400 KB unzipped and 130 KB zipped.
+`papers-pdf/`, `tests/` and `scripts/` stay in the repository and out of the skill. The packaged skill is about 1.1 MB unzipped and 380 KB zipped.
 
 ## Cite
 
 To cite the knowledge base, use [`CITATION.cff`](CITATION.cff).
 
-> de Sousa K, Youngberg B, Chase R, Laporte MA (2026). Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 0.1.0. https://github.com/AgrDataSci/tricot-knowledge-base
+> de Sousa K, Youngberg B, Chase R, Laporte MA (2026). Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. https://github.com/AgrDataSci/tricot-knowledge-base
 
 Cite the original papers for any finding you use.
 
-A short paper describing the knowledge base, its verification and its use with AI assistants is in [`docs/paper.pdf`](docs/paper.pdf).
+A short software paper describing the knowledge base, its verification and its use with AI assistants is in [`docs/paper.pdf`](docs/paper.pdf). [`docs/`](docs/) also holds a working paper for CGSpace on the CGIAR Digital Transformation Accelerator, and [`CHANGELOG.md`](CHANGELOG.md) records each release.
+
+Each release is archived on Zenodo with its own DOI. The archive holds everything except the source PDFs, which stay in this repository under their original licences.
 
 ## License
 

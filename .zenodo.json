@@ -1,0 +1,61 @@
+{
+  "title": "Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-14",
+  "description": "<p>A knowledge base of the open-access literature on tricot (triadic comparison of technology options), on-farm testing and product testing with farmers and consumers. It holds 72 cards, 61 on the tricot team's own work and 11 on external literature curated by the core team to give context and reduce team bias. 53 cards cover peer-reviewed papers, and every card has been checked against its source by a person.</p><p>Each card records the questions a source answers, its main argument, methods, stated limitations, key numbers with their primary sources, and links to the underlying data and code. Cards declare how papers build on each other with the Citation Typing Ontology, exported as JSON-LD. A people file records how to credit the researchers behind each card and whether they agreed to be suggested as contacts.</p><p>The repository works as a skill for AI assistants, with rules on evidence boundaries, attribution and contact consent, and is readable by people and other AI tools. It is the evidence layer of <a href=\"https://github.com/AgrDataSci/maniva\">maniva</a>, an open commons for agricultural research. A software paper and a working paper for CGSpace describing it are in docs/.</p><p>The source PDFs are kept in the GitHub repository and left out of this archive. papers-pdf/LICENSES.md lists each one with its licence and link. Cite the original papers for any finding you use.</p>",
+  "creators": [
+    {
+      "name": "de Sousa, Kauê",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-7571-7845"
+    },
+    {
+      "name": "Youngberg, Brayden",
+      "affiliation": "Bioversity International",
+      "orcid": "0009-0008-0103-0208"
+    },
+    {
+      "name": "Chase, Rachel",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-5859-6455"
+    },
+    {
+      "name": "Laporte, Marie-Angélique",
+      "affiliation": "Bioversity International",
+      "orcid": "0000-0002-8461-9745"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "tricot",
+    "citizen science",
+    "on-farm testing",
+    "participatory variety selection",
+    "plant breeding",
+    "product testing",
+    "demand-led breeding",
+    "AI-ready documentation",
+    "knowledge base",
+    "FAIR principles",
+    "agent skills",
+    "maniva"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AgrDataSci/tricot-knowledge-base",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24011051",
+      "relation": "isPartOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Funding: CGIAR Digital Transformation Accelerator, package AI Phenotyping Recommender for Late-Stage Breeding (Alliance_DTA_02PhenoRecommender), Deliverable 5; Gates Foundation, 1000FARMS (INV-031561); CGIAR Breeding for Tomorrow, project Enabling Breakthrough Product Delivery through Regional Breeding Networks, Gates Foundation through CIMMYT (subgrant BRS_2026_499). Rights are held by the International Plant Genetic Resources Institute (Bioversity International)."
+}
