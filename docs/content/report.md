@@ -109,7 +109,7 @@ The knowledge base is a curated synthesis, not a systematic review. Most cards c
 
 ## Data and code availability
 
-The knowledge base, its scripts, review records and evaluations are at <https://github.com/AgrDataSci/tricot-knowledge-base> under CC BY 4.0, with version 1.0.0 archived on Zenodo. The source documents stay on GitHub under their original licences, listed in `papers-pdf/LICENSES.md`, and are left out of the Zenodo deposit. `docs/script/kb-figures.py` draws the figures from `index.json` and `SKILL.md` and writes the numbers behind them to `docs/output/figure-data/`. No personal data are included.
+The knowledge base, its scripts, review records and evaluations are at <https://github.com/AgrDataSci/tricot-knowledge-base> under CC BY 4.0, with version 1.0.0 archived on Zenodo (https://doi.org/10.5281/zenodo.25207171). The source documents stay on GitHub under their original licences, listed in `papers-pdf/LICENSES.md`, and are left out of the Zenodo deposit. `docs/script/kb-figures.py` draws the figures from `index.json` and `SKILL.md` and writes the numbers behind them to `docs/output/figure-data/`. No personal data are included.
 
 ## References
 
@@ -118,7 +118,7 @@ The knowledge base, its scripts, review records and evaluations are at <https://
 - de Sousa K, van Etten J, Manners R, et al. 2024. The tricot approach. An agile framework for decentralized on-farm testing supported by citizen science. A retrospective. Agronomy for Sustainable Development 44, 8. https://doi.org/10.1007/s13593-023-00937-1
 - de Sousa K, Laporte M-A, Abate L, Abdulmalik RO, Abidin E, et al. 2025. Global multi-crop agricultural trial data supported by citizen science. tricot-data. Zenodo. https://doi.org/10.5281/zenodo.17112491
 - de Sousa K, Laporte M-A, Youngberg B, Cremaschi A, Chase R, Rouard M, Guignon V, van Etten J. 2026a. maniva. An open commons for agricultural research. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.24011051
-- de Sousa K, Youngberg B, Chase R, Laporte M-A. 2026b. Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. https://github.com/AgrDataSci/tricot-knowledge-base
+- de Sousa K, Youngberg B, Chase R, Laporte M-A. 2026b. Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25207171
 - de Sousa K, Youngberg B, van Heerwaarden J, Dorado-Betancourt H, van Etten J. 2026c. Analytical workflows for product testing with users in agriculture. From rankings and measurements to breeding and product decisions. Version 0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25201215
 - Howland F, Quintero Cano K, Caleño E, Moreno M. 2025. 1000FARMS. Scaling the use of tricot data for breeding decisions. An outcome study. Bioversity International and CIAT. https://hdl.handle.net/10568/181675
 - Nabateregga M, Dorado-Betancourt H, Solberg SØ, van Etten J, van Heerwaarden J, Gregory T, de Sousa K. 2025. Accuracy of farmer-generated yield estimations of common bean in decentralised on-farm trials in sub-Saharan Africa. European Journal of Agronomy. https://doi.org/10.1016/j.eja.2025.127730

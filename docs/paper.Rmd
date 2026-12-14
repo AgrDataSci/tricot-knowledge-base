@@ -52,7 +52,7 @@ output:
 
 # Suggested citation
 
-> de Sousa, K.; Youngberg, B.; Chase, R.; Laporte, M.-A. (2026) Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. Zenodo. <https://github.com/AgrDataSci/tricot-knowledge-base>.
+> de Sousa, K.; Youngberg, B.; Chase, R.; Laporte, M.-A. (2026) Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. Zenodo. <https://doi.org/10.5281/zenodo.25207171>.
 
 The most recent version of the knowledge base and this paper is always available at the repository link above.
 
@@ -152,7 +152,7 @@ Demand-led products need evidence on what users value, how products perform in t
 
 # Code and data availability
 
-The knowledge base and this paper are openly available on GitHub at <https://github.com/AgrDataSci/tricot-knowledge-base>, and each release is archived on Zenodo with its own DOI. The cards and documentation are released under a CC BY 4.0 license, with rights held by the International Plant Genetic Resources Institute (Bioversity International). The source documents stay in the GitHub repository under their original licenses, listed in `papers-pdf/LICENSES.md`, and are left out of the Zenodo archive.
+The knowledge base and this paper are openly available on GitHub at <https://github.com/AgrDataSci/tricot-knowledge-base>, and each release is archived on Zenodo (<https://doi.org/10.5281/zenodo.25207171>). The cards and documentation are released under a CC BY 4.0 license, with rights held by the International Plant Genetic Resources Institute (Bioversity International). The source documents stay in the GitHub repository under their original licenses, listed in `papers-pdf/LICENSES.md`, and are left out of the Zenodo archive.
 
 # Acknowledgments
 

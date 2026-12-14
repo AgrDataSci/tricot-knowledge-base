@@ -197,13 +197,13 @@ cd build && zip -r ../tricot-knowledge-base.zip tricot-knowledge-base
 
 To cite the knowledge base, use [`CITATION.cff`](CITATION.cff).
 
-> de Sousa K, Youngberg B, Chase R, Laporte MA (2026). Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. https://github.com/AgrDataSci/tricot-knowledge-base
+> de Sousa K, Youngberg B, Chase R, Laporte MA (2026). Evidence base on product testing with users in agriculture. An AI-ready synthesis of the literature. Version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25207171
 
 Cite the original papers for any finding you use.
 
 A short software paper describing the knowledge base, its verification and its use with AI assistants is in [`docs/paper.pdf`](docs/paper.pdf). [`docs/`](docs/) also holds a working paper for CGSpace on the CGIAR Digital Transformation Accelerator, and [`CHANGELOG.md`](CHANGELOG.md) records each release.
 
-Each release is archived on Zenodo with its own DOI. The archive holds everything except the source PDFs, which stay in this repository under their original licences.
+Each release is archived on Zenodo with its own DOI. The concept DOI [10.5281/zenodo.25207171](https://doi.org/10.5281/zenodo.25207171) always resolves to the latest version. The archive holds everything except the source PDFs, which stay in this repository under their original licences.
 
 ## License
 

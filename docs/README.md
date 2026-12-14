@@ -27,4 +27,4 @@ The renderer needs the Python packages markdown and pyyaml, Google Chrome or Chr
 
 ## Status
 
-Draft for review by the authors. The counts in the text come from the files of this repository on 14 December 2026, and the pilot exchange was run on the same day. The analysis level is none, since the figures count the repository's own files. Set `approved: true` in `report.yml` once the authors approve the text, put the concept DOI of the repository in `colophon.citation` once Zenodo issues it, render again and deposit the PDF on CGSpace. Put the CGSpace handle in `colophon.handle` when CGSpace issues it.
+Draft for review by the authors. The counts in the text come from the files of this repository on 14 December 2026, and the pilot exchange was run on the same day. The analysis level is none, since the figures count the repository's own files. The citation carries the concept DOI of the repository (10.5281/zenodo.25207171). Set `approved: true` in `report.yml` once the authors approve the text, render again and deposit the PDF on CGSpace. Put the CGSpace handle in `colophon.handle` when CGSpace issues it.

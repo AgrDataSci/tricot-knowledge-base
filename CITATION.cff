@@ -13,6 +13,7 @@ abstract: >-
   out of the archived release. papers-pdf/LICENSES.md lists each one with its
   licence and link.
 version: "1.0.0"
+doi: 10.5281/zenodo.25207171
 date-released: 2026-12-14
 authors:
   - family-names: de Sousa
