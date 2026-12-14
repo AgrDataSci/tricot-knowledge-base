@@ -208,3 +208,5 @@ Each release is archived on Zenodo with its own DOI. The archive holds everythin
 ## License
 
 Paper cards and documentation are released under [CC BY 4.0](LICENSE), with rights held by the International Plant Genetic Resources Institute (Bioversity International). The PDFs in `papers-pdf/` keep their original licenses, listed in [`papers-pdf/LICENSES.md`](papers-pdf/LICENSES.md). Three papers are CC BY-NC-ND and are shared unmodified for non-commercial use.
+
+
